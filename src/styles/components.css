@@ -680,3 +680,27 @@
 .page-content h2:first-child {
     margin-top: 0;
 }
+
+/* Portfolio card heading */
+
+.work-card-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.work-card-heading .eyebrow {
+    margin: 0;
+}
+
+.project-status {
+    padding: 6px 10px;
+    border-radius: 6px;
+    background: #eff6ff;
+    color: var(--color-accent);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
