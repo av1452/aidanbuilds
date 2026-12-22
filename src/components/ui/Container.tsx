@@ -5,12 +5,12 @@ interface ContainerProps {
     className?: string;
 }
 
-export default function Container({ 
-    children, 
-    className = "" 
+export default function Container({
+    children,
+    className = "",
 }: ContainerProps) {
     return (
-        <div className={`mx-auto px-4 sm:px-6 lg:px-8 ${className}`}>
+        <div className={`container ${className}`.trim()}>
             {children}
         </div>
     );
