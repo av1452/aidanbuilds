@@ -636,3 +636,34 @@
     font-size: 0.85rem;
 }
 
+
+/* About section spacing refinement */
+
+.about-content .section-heading {
+    margin-bottom: 24px;
+}
+
+.about-content .section-heading h2 {
+    margin-bottom: 12px;
+}
+
+.about-content .section-heading p {
+    margin-bottom: 16px;
+}
+
+.about-content > p {
+    margin-bottom: 14px;
+    line-height: 1.7;
+}
+
+.about-content .text-link {
+    margin-top: 6px;
+}
+
+/* Homepage selected work */
+
+.selected-work-link {
+    display: flex;
+    justify-content: center;
+    margin-top: 36px;
+}

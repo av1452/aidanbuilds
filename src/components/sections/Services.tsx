@@ -1,61 +1,68 @@
-import { ArrowRight, Code, Lightbulb, Settings } from "lucide-react";
+import {
+    ArrowRight,
+    Code,
+    Laptop,
+    Workflow,
+} from "lucide-react";
+
 import { Link } from "react-router-dom";
+
 import Container from "../ui/Container";
 import SectionHeading from "../ui/SectionHeading";
 
 const services = [
-  {
-    icon: Code,
-    title: "Service One",
-    description:
-      "Describe your first main service and how it helps your customers.",
-  },
-  {
-    icon: Lightbulb,
-    title: "Service Two",
-    description:
-      "Explain another way your business provides value to its customers.",
-  },
-  {
-    icon: Settings,
-    title: "Service Three",
-    description:
-      "Highlight an additional service, specialty, or area of expertise.",
-  },
+    {
+        icon: Laptop,
+        title: "Website Development",
+        description:
+            "Modern, responsive websites designed to establish your online presence, showcase what you do, and create a great experience for visitors.",
+    },
+    {
+        icon: Code,
+        title: "Application Development",
+        description:
+            "Custom applications built around your ideas, requirements, and workflows, with an emphasis on functionality and usability.",
+    },
+    {
+        icon: Workflow,
+        title: "Custom Software Solutions",
+        description:
+            "Practical software solutions that address technical challenges, simplify processes, and help make everyday work easier.",
+    },
 ];
 
 export default function Services() {
-  return (
-    <section className="section services-section">
-      <Container>
-        <SectionHeading
-          eyebrow="What We Do"
-          title="How we can help"
-          description="Explore the services and solutions we offer."
-        />
+    return (
+        <section className="section services-section">
+            <Container>
+                <SectionHeading
+                    eyebrow="What I Do"
+                    title="Digital solutions built around your needs."
+                    description="From websites to custom applications, I focus on building useful, thoughtfully designed technology that serves a purpose."
+                />
 
-        <div className="services-grid">
-          {services.map((service) => {
-            const Icon = service.icon;
+                <div className="services-grid">
+                    {services.map((service) => {
+                        const Icon = service.icon;
 
-            return (
-              <article className="service-card" key={service.title}>
-                <div className="service-icon">
-                  <Icon size={28} />
+                        return (
+                            <article className="service-card" key={service.title}>
+                                <div className="service-icon">
+                                    <Icon size={28} />
+                                </div>
+
+                                <h3>{service.title}</h3>
+
+                                <p>{service.description}</p>
+
+                                <Link to="/services" className="text-link">
+                                    Explore services <ArrowRight size={18} />
+                                </Link>
+                            </article>
+                        );
+                    })}
                 </div>
-
-                <h3>{service.title}</h3>
-
-                <p>{service.description}</p>
-
-                <Link to="/services" className="text-link">
-                  Learn more <ArrowRight size={18} />
-                </Link>
-              </article>
-            );
-          })}
-        </div>
-      </Container>
-    </section>
-  );
+            </Container>
+        </section>
+    );
 }

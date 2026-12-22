@@ -1,19 +1,17 @@
 import Hero from "../components/sections/Hero";
 import About from "../components/sections/About";
 import Services from "../components/sections/Services";
-import Features from "../components/sections/Features";
-import Testimonials from "../components/sections/Testimonials";
+import SelectedWork from "../components/sections/SelectedWork";
 import Contact from "../components/sections/Contact";
 
 export default function Home() {
-  return (
-    <>
-      <Hero />
-      <About />
-      <Services />
-      <Features />
-      <Testimonials />
-      <Contact />
-    </>
-  );
+    return (
+        <>
+            <Hero />
+            <About />
+            <Services />
+            <SelectedWork />
+            <Contact />
+        </>
+    );
 }
