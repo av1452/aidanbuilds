@@ -136,7 +136,7 @@
 /* Hero */
 
 .hero {
-  padding: 88px 0;
+  padding: 64px 0;
   background:
     radial-gradient(circle at 85% 20%, rgba(37, 99, 235, 0.09), transparent 34%),
     var(--color-surface);
@@ -393,8 +393,12 @@
 /* Interior pages */
 
 .page-hero {
-  padding: 88px 0;
+  padding: 40px 0;
   background: var(--color-surface);
+}
+
+.page-hero .section-heading {
+  margin-bottom: 0;
 }
 
 .page-content {
@@ -666,4 +670,13 @@
     display: flex;
     justify-content: center;
     margin-top: 36px;
+}
+
+/* About page spacing refinement */
+.section:has(.page-content) {
+    padding-top: 48px;
+}
+
+.page-content h2:first-child {
+    margin-top: 0;
 }
