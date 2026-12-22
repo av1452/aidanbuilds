@@ -126,3 +126,43 @@
     gap: 28px;
   }
 }
+/* Portfolio responsiveness */
+
+@media (max-width: 900px) {
+    .work-card {
+        padding: 28px;
+    }
+}
+
+@media (max-width: 640px) {
+    .work-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .work-card {
+        min-height: auto;
+        padding: 26px;
+    }
+
+    .work-card h2 {
+        font-size: 1.35rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .site-footer {
+        padding: 56px 0 24px;
+    }
+
+    .footer-inner {
+        gap: 40px;
+        padding-bottom: 40px;
+    }
+
+    .footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+}

@@ -1,36 +1,70 @@
 import { Link } from "react-router-dom";
+import { ArrowUpRight } from "lucide-react";
+
 import { siteConfig } from "../../config/site";
 
 export default function Footer() {
-  return (
-    <footer className="site-footer">
-      <div className="container footer-inner">
-        <div>
-          <Link to="/" className="footer-logo">
-            {siteConfig.name}
-          </Link>
+    const socialLinks = [
+        { label: "GitHub", href: siteConfig.socialLinks.github },
+        { label: "Instagram", href: siteConfig.socialLinks.instagram },
+        { label: "LinkedIn", href: siteConfig.socialLinks.linkedin },
+    ].filter((item) => item.href);
 
-          <p>{siteConfig.description}</p>
-        </div>
+    return (
+        <footer className="site-footer">
+            <div className="container">
+                <div className="footer-inner">
+                    <div className="footer-brand">
+                        <Link to="/" className="footer-logo">
+                            aidanbuilds<span>.dev</span>
+                        </Link>
 
-        <div className="footer-contact">
-          {siteConfig.contact.email && (
-            <a href={`mailto:${siteConfig.contact.email}`}>
-              {siteConfig.contact.email}
-            </a>
-          )}
+                        <p>{siteConfig.description}</p>
 
-          {siteConfig.contact.phone && (
-            <a href={`tel:${siteConfig.contact.phone}`}>
-              {siteConfig.contact.phone}
-            </a>
-          )}
-        </div>
-      </div>
+                        <span className="footer-caption">
+                            Independent digital development studio
+                        </span>
+                    </div>
 
-      <div className="container footer-bottom">
-        <p>© {new Date().getFullYear()} {siteConfig.name}. All rights reserved.</p>
-      </div>
-    </footer>
-  );
+                    <div className="footer-contact">
+                        <span className="footer-heading">
+                            Have a project in mind?
+                        </span>
+
+                        <a
+                            className="footer-email"
+                            href={`mailto:${siteConfig.contact.email}`}
+                        >
+                            {siteConfig.contact.email}
+                            <ArrowUpRight size={18} />
+                        </a>
+
+                        {socialLinks.length > 0 && (
+                            <div className="footer-socials">
+                                {socialLinks.map((item) => (
+                                    <a
+                                        key={item.label}
+                                        href={item.href}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >
+                                        {item.label}
+                                    </a>
+                                ))}
+                            </div>
+                        )}
+                    </div>
+                </div>
+
+                <div className="footer-bottom">
+                    <p>
+                        © {new Date().getFullYear()} {siteConfig.name}.
+                        All rights reserved.
+                    </p>
+
+                    <span>{siteConfig.contact.location}</span>
+                </div>
+            </div>
+        </footer>
+    );
 }
