@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
-
 import { siteConfig } from "../../config/site";
 
 export default function Footer() {
@@ -15,8 +14,8 @@ export default function Footer() {
             <div className="container">
                 <div className="footer-inner">
                     <div className="footer-brand">
-                        <Link to="/" className="footer-logo">
-                            aidanbuilds<span>.dev</span>
+                        <Link to="/" className="footer-logo" aria-label="Aidan Builds home">
+                            <img src="/images/AV-cropped.png" alt="Aidan Builds" />
                         </Link>
 
                         <p>{siteConfig.description}</p>
@@ -61,7 +60,6 @@ export default function Footer() {
                         © {new Date().getFullYear()} {siteConfig.name}.
                         All rights reserved.
                     </p>
-
                     <span>{siteConfig.contact.location}</span>
                 </div>
             </div>

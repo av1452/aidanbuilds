@@ -18,7 +18,7 @@ export default function Hero() {
 
           <p>
             {siteConfig.description}
-            {" "}Discover how we can help bring your ideas to life.
+            {" "}Discover how I can help bring your ideas to life.
           </p>
 
           <div className="hero-actions">

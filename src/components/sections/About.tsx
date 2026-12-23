@@ -37,9 +37,11 @@ export default function About() {
                     </div>
 
                     <div className="about-image">
-                        <div className="image-placeholder">
-                            <span>About Aidan</span>
-                        </div>
+                        <img
+                            src="/images/aidan.jpeg"
+                            alt="Portrait of Aidan Vazquez"
+                            className="about-photo"
+                        />
                     </div>
                 </div>
             </Container>
