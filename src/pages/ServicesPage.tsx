@@ -39,9 +39,9 @@ const services = [
         icon: Workflow,
         title: "Custom Software Solutions",
         description:
-            "I develop practical software solutions tailored to specific needs, helping simplify processes, address technical challenges, and make everyday tasks more efficient.",
+            "I build custom tools and software to solve real problems—cutting out manual work and making day-to-day workflows faster.",
         details: [
-            "Software tailored to specific needs",
+            "Custom tools built for your workflow",
             "Workflow and process improvements",
             "Database-driven solutions",
             "Hardware and software integration",

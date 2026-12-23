@@ -78,7 +78,7 @@ export default function ContactPage() {
                     <div className="contact-page-grid">
                         <div className="contact-intro">
                             <span className="eyebrow">Get in Touch</span>
-                            <h2>Let's build something meaningful.</h2>
+                            <h2>Let's talk through your project.</h2>
                             <p>
                                 Whether you need a new website, an application,
                                 or a custom software solution, I'm happy to

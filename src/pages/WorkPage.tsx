@@ -76,7 +76,7 @@ export default function WorkPage() {
                                         <a
                                             href={project.link}
                                             target="_blank"
-                                            rel="noreferrer"
+                                            rel="noopener noreferrer"
                                             className="text-link"
                                         >
                                             {project.linkLabel}
