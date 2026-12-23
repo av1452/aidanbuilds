@@ -6,6 +6,8 @@ import AboutPage from "./pages/AboutPage";
 import ServicesPage from "./pages/ServicesPage";
 import WorkPage from "./pages/WorkPage";
 import ContactPage from "./pages/ContactPage";
+import PrivacyPage from "./pages/PrivacyPage";
+import AccessibilityPage from "./pages/AccessibilityPage";
 
 import "./App.css";
 
@@ -19,6 +21,8 @@ function App() {
                     <Route path="/services" element={<ServicesPage />} />
                     <Route path="/work" element={<WorkPage />} />
                     <Route path="/contact" element={<ContactPage />} />
+                    <Route path="/privacy" element={<PrivacyPage />} />
+                    <Route path="/accessibility" element={<AccessibilityPage />} />
                 </Route>
             </Routes>
         </BrowserRouter>

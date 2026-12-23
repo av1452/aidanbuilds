@@ -60,7 +60,11 @@ export default function Footer() {
                         © {new Date().getFullYear()} {siteConfig.name}.
                         All rights reserved.
                     </p>
-                    <span>{siteConfig.contact.location}</span>
+                    <div className="footer-legal-links" style={{ display: "flex", gap: "1.25rem", flexWrap: "wrap", alignItems: "center" }}>
+                        <Link to="/privacy">Privacy Policy</Link>
+                        <Link to="/accessibility">Accessibility</Link>
+                        <span>{siteConfig.contact.location}</span>
+                    </div>
                 </div>
             </div>
         </footer>

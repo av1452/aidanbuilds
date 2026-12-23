@@ -839,3 +839,28 @@
   object-position: center top;
   border-radius: 16px;
 }
+
+.legal-content {
+    max-width: 720px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    line-height: 1.7;
+}
+
+.legal-content h2 {
+    margin-top: 1.5rem;
+    font-size: 1.25rem;
+}
+
+.legal-content ul {
+    padding-left: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.legal-content a {
+    color: var(--color-accent);
+    text-decoration: underline;
+}
