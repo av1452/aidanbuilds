@@ -15,7 +15,7 @@ export default function Footer() {
                 <div className="footer-inner">
                     <div className="footer-brand">
                         <Link to="/" className="footer-logo" aria-label="Aidan Builds home">
-                            <img src="/images/AV-cropped.png" alt="Aidan Builds" />
+                            <img src="/images/AV-cropped.png" alt="" />
                         </Link>
 
                         <p>{siteConfig.description}</p>
@@ -35,7 +35,7 @@ export default function Footer() {
                             href={`mailto:${siteConfig.contact.email}`}
                         >
                             {siteConfig.contact.email}
-                            <ArrowUpRight size={18} />
+                            <ArrowUpRight size={18} aria-hidden="true" />
                         </a>
 
                         {socialLinks.length > 0 && (
@@ -47,7 +47,7 @@ export default function Footer() {
                                         target="_blank"
                                         rel="noopener noreferrer"
                                     >
-                                        {item.label}
+                                        {item.label}<span className="sr-only"> (opens in a new tab)</span>
                                     </a>
                                 ))}
                             </div>

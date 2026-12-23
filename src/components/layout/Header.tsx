@@ -6,7 +6,7 @@ export default function Header() {
         <header className="site-header">
             <div className="container header-inner">
                 <Link to="/" className="site-logo" aria-label="Aidan Builds home">
-                    <img src="/images/AV-cropped.png" alt="Aidan Builds" />
+                    <img src="/images/AV-cropped.png" alt="" />
                 </Link>
 
                 <nav className="main-navigation" aria-label="Main navigation">

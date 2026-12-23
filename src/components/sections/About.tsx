@@ -32,7 +32,7 @@ export default function About() {
                         </p>
 
                         <Link to="/about" className="text-link">
-                            More about me <ArrowRight size={18} />
+                            More about me <ArrowRight size={18} aria-hidden="true" />
                         </Link>
                     </div>
 

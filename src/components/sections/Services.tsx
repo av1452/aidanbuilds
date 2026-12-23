@@ -56,7 +56,7 @@ export default function Services() {
                                 <p>{service.description}</p>
 
                                 <Link to="/services" className="text-link">
-                                    Explore services <ArrowRight size={18} />
+                                    Explore services <ArrowRight size={18} aria-hidden="true" />
                                 </Link>
                             </article>
                         );

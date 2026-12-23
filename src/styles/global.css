@@ -14,7 +14,7 @@
     --color-background: #fafaf9;
     --color-surface: #f1f5f9;
     --color-text: #0f172a;
-    --color-muted: #64748b;
+    --color-muted: #475569;
     --color-border: #e2e8f0;
     --color-white: #ffffff;
 
@@ -119,4 +119,37 @@ p {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 16px;
+  z-index: 1000;
+  padding: 10px 16px;
+  background: #172554;
+  color: #ffffff;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+main:focus {
+  outline: none;
 }
